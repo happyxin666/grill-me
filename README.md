@@ -4,6 +4,7 @@
 
 [![Skill](https://img.shields.io/badge/type-Agent%20Skill-blue)](SKILL.md)
 [![Language](https://img.shields.io/badge/language-中文-red)](README.md)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 ---
 
@@ -84,7 +85,8 @@ git clone https://github.com/happyxin666/grill-me.git
 ```
 grill-me/
 ├── SKILL.md    # Skill 定义与完整说明（含 YAML frontmatter）
-└── README.md   # 本说明文档
+├── README.md   # 本说明文档
+└── LICENSE     # MIT 开源许可证
 ```
 
 ## SKILL.md 元信息
@@ -99,4 +101,6 @@ description: >-
 
 ## 许可
 
-本仓库暂未声明开源许可证（No License）。如需转载或使用，请先联系仓库所有者。
+本项目以 [MIT License](LICENSE) 开源发布，可自由使用、修改、分发与商用，保留版权与许可声明即可。
+
+Copyright (c) 2026 happyxin666
